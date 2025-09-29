@@ -1,0 +1,12 @@
+{
+  "Students": {
+    "name": "Richord",
+    "location": "US",
+    "phone": "87323345",
+    "courses": [
+      "C",
+      "Java"
+    ],
+    "id": 1
+  }
+}
